@@ -229,7 +229,7 @@ This package implements two formatters:
 - CSVFormatter - output the content as CSV File (field delimited)
 - FixedSizeColumnFormatter - output the content with columns defined by length.
 
-[Click here](http://opensource.byjg.com/php/anydataset.html#formatters) for more information about formatters.
+[Click here](https://opensource.byjg.com/docs/php/anydataset#using-formatters) for more information about formatters.
 
 ### CSVFormatter
 
